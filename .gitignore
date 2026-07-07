@@ -1,0 +1,12 @@
+# Node dependencies
+node_modules/
+
+# Local database (Do not push test users, passwords, or local history)
+database.sqlite
+
+# Executables and Binaries (Too heavy for Git, users should download their own)
+ngrok.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
