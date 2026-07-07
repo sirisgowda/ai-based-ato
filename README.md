@@ -2,60 +2,64 @@
 
 ## Overview
 
-The **AI-Based Early Warning System for Account Takeover (ATO)** is a software engineering project that focuses on building an intelligent backend system to detect suspicious account activities and provide early warnings against possible account compromise.
+The **AI-Based Early Warning System for Account Takeover (ATO)** is a Software Engineering project designed to detect suspicious account activities and provide early warnings against potential account compromise.
 
-The application analyzes user login behavior, device information, and access patterns to calculate risk levels and improve account security.
-
-The project demonstrates backend development, authentication systems, database integration, API development, and real-time risk monitoring.
+The system analyzes user activities, login behavior, and device information to identify unusual patterns and generate risk assessments. The project demonstrates full-stack application development, user interface design, backend integration, authentication, and database management.
 
 ---
 
-# Key Features
+# Features
 
-- User registration and authentication system
-- Secure password encryption
+- User registration and login system
+- Secure authentication workflow
+- Interactive user interface
 - User activity monitoring
 - Device and browser information tracking
 - Suspicious login detection
 - Risk-based account analysis
 - Real-time security warnings
-- Automated database management
-- REST API based backend architecture
+- Database integration
+- API-based communication between frontend and backend
 
 ---
 
 # System Architecture
-             Client
-               |
-               |
-               v
-        Ngrok Tunnel
-               |
-               |
-               v
-      Node.js Express Server
-               |
-  --------------------------------
-  |              |               |
-  v              v               v
-  
-  Authentication Risk Analysis User Tracking
-Service Engine Module
-| | |
---------------------------------
-|
-v
-SQLite Database
-|
-v
-Risk Score Generation
-& Warning System
+
+```
+                    User
+                     |
+                     v
+              Frontend Interface
+                     |
+                     v
+              Backend API Server
+                     |
+        --------------------------------
+        |              |               |
+        v              v               v
+ Authentication   Risk Analysis    User Activity
+ Module            Module          Tracking
+        |              |               |
+        --------------------------------
+                     |
+                     v
+              SQLite Database
+                     |
+                     v
+            Risk Evaluation System
+```
 
 ---
 
 # Technology Stack
 
-## Backend Development
+## Frontend
+
+- HTML
+- CSS
+- JavaScript
+
+## Backend
 
 - Node.js
 - Express.js
@@ -64,11 +68,12 @@ Risk Score Generation
 
 - SQLite
 
-## Security Libraries
+## Security & Utilities
 
 - bcrypt.js
 - CORS
 - User-Agent Parser
+- Axios
 
 ## Development Tools
 
@@ -79,17 +84,14 @@ Risk Score Generation
 
 ---
 
-# Project Workflow
+# Application Workflow
 
-1. User creates an account and logs into the system.
-2. Authentication service validates user credentials.
-3. System collects login-related information:
-   - Device details
-   - Browser information
-   - Access patterns
-4. Risk analysis module evaluates suspicious activities.
-5. System generates an early warning if abnormal behavior is detected.
-6. Data is stored and managed using SQLite.
+1. User accesses the application through the frontend interface.
+2. User registers or logs into the system.
+3. Frontend communicates with backend APIs for authentication and data processing.
+4. User activity and device information are collected.
+5. The system evaluates activity patterns and calculates risk levels.
+6. Security warnings are generated for suspicious behavior.
 
 ---
 
@@ -102,107 +104,153 @@ Install:
 - Node.js
 - Ngrok
 
-Create a free Ngrok account and generate your authentication token.
+Create a free Ngrok account and generate an authentication token.
 
 ---
 
-## 1. Clone Repository
+# 1. Clone Repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/ai-based-ato.git
 
 cd ai-based-ato
+```
 
-2. Install Dependencies
+---
+
+# 2. Install Dependencies
 
 Run:
+
+```bash
 npm install
+```
 
-Installed packages include:
+This installs required packages:
 
-express
-sqlite3
-bcryptjs
-cors
-axios
-ua-parser-js
+- express
+- sqlite3
+- bcryptjs
+- cors
+- axios
+- ua-parser-js
 
-3. Configure Ngrok
+---
 
-Connect your Ngrok account:
+# 3. Configure Ngrok
 
+Connect Ngrok with your account:
+
+```bash
 ngrok config add-authtoken YOUR_AUTH_TOKEN
-Running the Application
-Start Backend Server
+```
+
+---
+
+# 4. Launch Application
+
+## Start Backend Server
 
 Run:
 
+```bash
 npm start
+```
 
-Backend runs on:
+The backend server runs on:
 
+```
 Port 3000
+```
 
 The application automatically creates:
 
+```
 database.sqlite
-Start Ngrok Tunnel
+```
+
+---
+
+## Start Ngrok Tunnel
 
 Open another terminal:
 
+```bash
 npx ngrok http 3000
+```
 
 or:
 
+```bash
 ngrok.exe http 3000
-Access Application
+```
 
-Ngrok provides a forwarding URL:
+---
+
+# 5. Access Application
+
+Ngrok generates a forwarding URL:
 
 Example:
 
+```
 https://xyz.ngrok-free.app
+```
 
 Open this URL in your browser.
 
 Do not use:
 
+```
 localhost:3000
+```
 
-Testing
-Test the application by:
-Creating a new user account
-Performing login operations
-Testing multiple login attempts
-Checking device/browser detection
-Observing generated risk warnings
+---
 
-Software Engineering Concepts Implemented
-Client-server architecture
-REST API design
-Backend service development
-Authentication and authorization
-Database integration
-Modular application structure
-Version control using Git
-Deployment using tunneling services
+# Testing the System
 
-Team Contribution
-Developed as a collaborative Software Engineering project.
+1. Register a new user account.
+2. Login using valid credentials.
+3. Perform multiple login attempts.
+4. Test different devices or browsers.
+5. Observe risk evaluation and security warnings.
 
-My Contribution
-Worked on backend application setup
-Assisted in implementing and testing system features
-Managed project documentation
-Used Git/GitHub for collaboration
-Performed application testing and debugging
-Future Improvements
-Machine learning based prediction model
-Cloud deployment
-Scalable database migration
-Advanced analytics dashboard
-Real-time notification system
-Microservices based architecture
+---
 
-License
-This project was developed for academic and software engineering purposes.
+# Software Engineering Concepts Implemented
+
+- Frontend development and user interface design
+- Client-server architecture
+- REST API integration
+- Authentication workflow
+- Database connectivity
+- Modular application structure
+- Version control using Git/GitHub
+- Application testing and debugging
+
+---
+
+# My Contribution
+
+- Developed and improved frontend components and user interface.
+- Integrated frontend screens with backend APIs.
+- Tested application workflows and user interactions.
+- Assisted in debugging and improving application functionality.
+- Collaborated with team members using Git/GitHub.
+
+---
+
+# Future Enhancements
+
+- Machine learning based risk prediction
+- Advanced analytics dashboard
+- Cloud deployment
+- Real-time notifications
+- Improved user experience and visualization
+- Scalable database architecture
+
+---
+
+# License
+
+This project was developed as part of a Software Engineering project for educational purposes.
